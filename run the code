@@ -1,0 +1,10 @@
+#libraries
+
+pip install streamlit yfinance pandas plotly
+
+# ----Run The Code----- #
+1. Save the file as app.py.
+2. In terminal, run:
+streamlit run app.py
+3. Open browser at:
+http://localhost:8501/
